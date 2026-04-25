@@ -1,5 +1,0 @@
-# 00-mios.toml
----
-
-[install]
-root-fs-type = "ext4"

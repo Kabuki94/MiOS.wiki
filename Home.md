@@ -1,1 +1,1 @@
-Welcome to the CloudWS-bootc wiki!
+Welcome to the MiOS wiki!

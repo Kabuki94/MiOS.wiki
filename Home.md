@@ -1,3 +1,4 @@
+<!-- 🌐 MiOS Artifact | Proprietor: Kabu.ki | https://github.com/kabuki94/mios -->
 # 🌐 MiOS Navigation
 
 ```json:knowledge
@@ -9,7 +10,7 @@
     "home",
     "navigation"
   ],
-  "last_rag_sync": "2026-04-26T20:36:16.027113"
+  "last_rag_sync": "2026-04-26T21:09:24.021681"
 }
 ```
 
@@ -56,4 +57,5 @@
 
 
 ---
-**Latest RAG Snapshot:** `artifacts/repo-rag-snapshot.json.gz` (2026-04-26 20:36:16)
+**Latest RAG Snapshot:** `artifacts/repo-rag-snapshot.json.gz` (2026-04-26 21:09:24)
+<!-- ⚖️ MiOS Proprietary Artifact | Copyright (c) 2026 Kabu.ki -->

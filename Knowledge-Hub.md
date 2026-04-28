@@ -6,7 +6,7 @@
   "summary": "Centralized index for all MiOS knowledge, context, and memories.",
   "logic_type": "index",
   "rag_compatible": true,
-  "last_sync": "2026-04-28 21:13:11 UTC"
+  "last_sync": "2026-04-28 21:52:34 UTC"
 }
 ```
 
@@ -57,13 +57,34 @@ This hub provides a navigable map of the MiOS ecosystem, compacting research, me
 ###  Automation Logic
 *Build scripts and deployment orchestration.*
 
+- [Cephadm runs ALL server daemons as Podman containers.](automation/13-ceph-k3s.sh)
 - [Bootc kargs.d validator](automation/validate-kargs.py)
+- [Helper for tar overlay](automation/08-system-overlay.sh)
+- [Handles validation, security policies, systemd defaults, and cleanup.](automation/99-finalize.sh)
+- [Handles User, PAM, Hostname, Services, Security, and Firewall.](automation/20-system.sh)
+- [Lockdown fapolicyd if it exists](automation/37-security-fs.sh)
+- [Handles MOK keys, Secure Boot enrollment, and final bootloader config.](automation/98-boot-config.sh)
 - [manifest.json](automation/manifest.json)
+- [Executes all numbered scripts with integrated smoke testing](automation/build.sh)
+- [Handles GPU drivers, Virtualization, Containers, and specialized hardware.](automation/30-hardware.sh)
+- [>](automation/mios-build-builder.ps1)
+- [Handles Repository configuration (F44, Terra, COPRs) and Kernel extras.](automation/01-system-base.sh)
+- [v0.1.3 fix:](automation/53-bake-lookingglass-client.sh)
+- [kernel shipped in the base image, sign it with the ublue MOK, and bake the](automation/52-bake-kvmfr.sh)
+- [STRATEGY: ucore has ZERO GNOME packages. We install exactly what we need.](automation/10-desktop.sh)
+- [Unified menu and interactive UI components for MiOS.](automation/lib/menu.sh)
+- [Shared helpers for MiOS build scripts.](automation/lib/common.sh)
+- [No ANSI colors, no Unicode. Maximum compatibility for all environments.](automation/lib/progress.sh)
+- [MiOS v0.1.3  Package extraction library](automation/lib/packages.sh)
 
 ### [OK] Validation & Evals
 *Health checks and smoke tests.*
 
+- [MiOS CI Smoke Test](evals/smoke-test.sh)
 - [manifest.json](evals/manifest.json)
+- [Analyzes QEMU serial console output for boot health indicators.](evals/smoke-check.sh)
+- [MiOS: QEMU Boot Validation](evals/qemu-boot-check.sh)
+- [MiOS v0.1.3  Ephemeral QEMU boot test](evals/bcvk-wrapper.sh)
 
 ### [RES] Research & Status
 *Upstream analysis and upcoming features.*

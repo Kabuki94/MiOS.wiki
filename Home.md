@@ -10,7 +10,7 @@
     "home",
     "navigation"
   ],
-  "last_rag_sync": "2026-04-28T13:25:46.991432",
+  "last_rag_sync": "2026-04-28T21:42:55.418584",
   "version": "0.1.4"
 }
 ```
